@@ -1,0 +1,234 @@
+/* Main Application Frame Background */
+#AppBackground {
+    background-color: #F0EDE8;
+}
+
+/* --- TOP BAR WIDGETS --- */
+#MenuBtn {
+    background-color: #FFFFFF;
+    border: 1px solid #E8E4DE;
+    border-radius: 14px;
+    color: #1A1A22;
+    font-size: 20px;
+    font-weight: bold;
+}
+#MenuBtn:pressed { background-color: #E8E4DE; }
+
+#DateBadge {
+    background-color: #FFFFFF;
+    border: 1px solid #E8E4DE;
+    border-radius: 14px;
+}
+
+#HijriText {
+    color: #B8892E;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+#GregText {
+    color: #1A1A22;
+    font-size: 15px;
+    font-weight: 600;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+#HistoryBtn {
+    background-color: qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #C9A84C, stop:1 #9A6E20);
+    border-radius: 14px;
+    border: none;
+}
+#HistoryBtn:pressed { background-color: #9A6E20; }
+
+
+/* --- DISPLAY AREA --- */
+#DisplayContainer {
+    background-color: transparent;
+    border-bottom: 1px solid rgba(184, 137, 46, 0.22);
+}
+
+#SubDisplay {
+    font-size: 16px;
+    font-weight: 400;
+    color: rgba(26, 26, 34, 0.5);
+    font-family: "Sora", "Segoe UI", Arial, sans-serif;
+}
+
+#MainDisplay {
+    font-size: 76px;
+    font-weight: 700; /* Reduced from 800 for a cleaner, sharper look */
+    color: #1A1A22;
+    font-family: "Sora", "Segoe UI", Arial, sans-serif; /* Matches the sleek buttons */
+    letter-spacing: -2px;
+}
+
+
+/* --- KEYPAD BUTTONS --- */
+QPushButton {
+    font-family: "Sora", "Segoe UI", Arial, sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    border-radius: 22px;
+    border: none;
+}
+
+/* Number Buttons & Decimal */
+#WhiteBtn {
+    background-color: #FFFFFF;
+    border: 1px solid rgba(0,0,0,0.04);
+    color: #1A1A22;
+}
+#WhiteBtn:pressed { background-color: #F8F6F2; }
+
+/* Operator Buttons (+, -, x, ÷, =) */
+#GreenBtn {
+    background-color: qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #3A7D5F, stop:1 #2A5C45);
+    color: #E8F8F0;
+    font-size: 26px;
+}
+#GreenBtn:pressed { background-color: #2A5C45; }
+
+/* Special Buttons (+TAX, +OUT) */
+#GoldBtn {
+    background-color: qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #D4A84C, stop:1 #B8892E);
+    color: white;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+#GoldBtn:pressed { background-color: #B8892E; }
+
+/* AC Button */
+#AcBtn {
+    background-color: qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #FFF0F0, stop:1 #FFE4E4);
+    color: #CC3333;
+    font-size: 16px;
+    font-weight: 800;
+}
+#AcBtn:pressed { background-color: #FFD0D0; }
+
+/* Backspace/Delete Button */
+#DelBtn {
+    background-color: #E8E4DE;
+    color: rgba(26, 26, 34, 0.6);
+    font-size: 20px;
+}
+#DelBtn:pressed { background-color: #D8D4CE; color: #1A1A22; }
+
+/* --- QMENU (DROPDOWN) --- */
+QMenu {
+    background-color: #FFFFFF;
+    border: 1px solid #E8E4DE;
+    border-radius: 8px;
+}
+QMenu::item {
+    padding: 10px 25px;
+    font-family: "Sora", "Segoe UI", sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: #1A1A22;
+}
+QMenu::item:selected {
+    background-color: #F8F6F2;
+    color: #B8892E;
+}
+
+/* History Timestamp */
+#TimeTxt {
+    font-size: 11px;
+    color: #B8892E;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+/* --- CUSTOM DIALOG BOXES (About, Tax, History) --- */
+QDialog {
+    background-color: #FAF8F4;
+}
+
+#PopupTitle {
+    font-family: "DM Serif Display", "Georgia", serif;
+    font-size: 26px;
+    color: #1A1A22;
+    margin-bottom: 5px;
+}
+
+#PopupDesc {
+    font-family: "Sora", "Segoe UI", sans-serif;
+    font-size: 14px;
+    color: rgba(26,26,34,0.7);
+}
+
+#TaxInput {
+    background-color: #FFFFFF;
+    border: 1px solid #E8E4DE;
+    border-radius: 12px;
+    font-size: 30px;
+    font-weight: 700;
+    color: #1A1A22;
+    padding: 10px;
+}
+
+#PopupBtn {
+    background-color: #3A7D5F;
+    color: white;
+    border-radius: 12px;
+    font-size: 16px;
+    padding: 12px;
+}
+#PopupBtn:pressed { background-color: #2A5C45; }
+
+#PopupCancelBtn {
+    background-color: #E8E4DE;
+    color: #1A1A22;
+    border-radius: 12px;
+    font-size: 16px;
+    padding: 12px;
+}
+
+/* Scrollable History Cards */
+#HistoryItem {
+    background-color: white;
+    border-radius: 16px;
+    border: 1px solid #E8E4DE;
+    padding: 14px;
+    margin-bottom: 10px;
+}
+
+#TimeTxt {
+    font-size: 11px;
+    color: #B8892E;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+#Expr {
+    font-size: 13px;
+    color: rgba(26,26,34,0.5);
+    margin-bottom: 4px;
+}
+
+#Res {
+    font-family: "DM Serif Display", serif;
+    font-size: 24px;
+    color: #1A1A22;
+}
+
+/* Date Dropdown inside Ledger */
+#DateCombo {
+    background-color: #FFFFFF;
+    border: 1px solid #E8E4DE;
+    border-radius: 8px;
+    padding: 5px 15px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #1A1A22;
+}
+
+/* Scrollbar styling */
+QScrollBar:vertical { width: 6px; background: transparent; }
+QScrollBar::handle:vertical { background: rgba(184,137,46,0.3); border-radius: 3px; }
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { height: 0px; }
