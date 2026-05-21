@@ -1,234 +1,491 @@
-/* Main Application Frame Background */
+/* ==========================================================================
+   PREMIUM MODERN LIGHT THEME - "MINIMALIST CASHMERE & IMPERIAL GOLD"
+   ========================================================================== */
+
+/* Main Application Background (Sleek Cashmere Cream / Alabaster) */
 #AppBackground {
-    background-color: #F0EDE8;
+    background-color: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #FDFDFB, stop:1 #FAF8F2);
 }
 
-/* --- TOP BAR WIDGETS --- */
+/* Custom Dialogs / Windows Background (Clean Warm Alabaster) */
+QDialog {
+    background-color: #FAF8F3;
+}
+
+/* --- TOP BAR NAVIGATION WIDGETS --- */
 #MenuBtn {
     background-color: #FFFFFF;
-    border: 1px solid #E8E4DE;
-    border-radius: 14px;
-    color: #1A1A22;
+    border: 1px solid #C4B49A;
+    border-radius: 16px;
+    color: #1E293B;
     font-size: 20px;
     font-weight: bold;
 }
-#MenuBtn:pressed { background-color: #E8E4DE; }
+#MenuBtn:pressed {
+    background-color: #FAF8F3;
+    border-color: #B5A384;
+}
+
+#BellBtn {
+    background-color: #FFFFFF;
+    border: 1px solid #C4B49A;
+    border-radius: 16px;
+    color: #B58E3F;
+    font-size: 18px;
+}
+#BellBtn:pressed {
+    background-color: #FAF8F3;
+    border-color: #B5A384;
+}
 
 #DateBadge {
     background-color: #FFFFFF;
-    border: 1px solid #E8E4DE;
-    border-radius: 14px;
+    border: 1px solid #C4B49A;
+    border-radius: 16px;
 }
 
 #HijriText {
-    color: #B8892E;
-    font-size: 11px;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    font-family: "Segoe UI", Arial, sans-serif;
+    color: #64748B;
+    font-size: 10px;
+    font-weight: 600;
+    font-family: "Sora", "Segoe UI", Arial, sans-serif;
 }
 
 #GregText {
-    color: #1A1A22;
-    font-size: 15px;
-    font-weight: 600;
-    font-family: "Segoe UI", Arial, sans-serif;
+    color: #0F172A;
+    font-size: 13px;
+    font-weight: 700;
+    font-family: "Sora", "Segoe UI", Arial, sans-serif;
 }
 
 #HistoryBtn {
-    background-color: qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #C9A84C, stop:1 #9A6E20);
-    border-radius: 14px;
-    border: none;
+    background-color: qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #10B981, stop:1 #059669);
+    border-radius: 16px;
+    border: 1px solid #059669;
 }
-#HistoryBtn:pressed { background-color: #9A6E20; }
+#HistoryBtn:pressed {
+    background-color: #059669;
+}
 
 
-/* --- DISPLAY AREA --- */
+/* --- CALCULATOR SCREEN AREA --- */
 #DisplayContainer {
-    background-color: transparent;
-    border-bottom: 1px solid rgba(184, 137, 46, 0.22);
+    background-color: #FFFFFF;
+    border: 2px solid #C4B49A;
+    border-radius: 20px;
+    margin-top: 10px;
+    margin-bottom: 10px;
 }
 
 #SubDisplay {
     font-size: 16px;
-    font-weight: 400;
-    color: rgba(26, 26, 34, 0.5);
+    font-weight: 500;
+    color: #475569;
     font-family: "Sora", "Segoe UI", Arial, sans-serif;
 }
 
 #MainDisplay {
-    font-size: 76px;
-    font-weight: 700; /* Reduced from 800 for a cleaner, sharper look */
-    color: #1A1A22;
-    font-family: "Sora", "Segoe UI", Arial, sans-serif; /* Matches the sleek buttons */
-    letter-spacing: -2px;
+    font-size: 64px;
+    font-weight: 800;
+    color: #0F172A;
+    font-family: "Sora", "Segoe UI", Arial, sans-serif;
+    letter-spacing: -1.5px;
 }
 
 
 /* --- KEYPAD BUTTONS --- */
 QPushButton {
     font-family: "Sora", "Segoe UI", Arial, sans-serif;
-    font-size: 22px;
-    font-weight: 600;
+    font-size: 21px;
+    font-weight: 700;
     border-radius: 22px;
     border: none;
 }
 
-/* Number Buttons & Decimal */
+/* Number Buttons & Decimal (Deep Pearl Matte Tiles) */
 #WhiteBtn {
     background-color: #FFFFFF;
-    border: 1px solid rgba(0,0,0,0.04);
-    color: #1A1A22;
+    border: 1px solid #C4B49A;
+    color: #1E293B;
 }
-#WhiteBtn:pressed { background-color: #F8F6F2; }
+#WhiteBtn:pressed {
+    background-color: #FAF8F3;
+    border-color: #B5A384;
+}
 
-/* Operator Buttons (+, -, x, ÷, =) */
+/* Standard Operator Buttons (+, -, x, ÷) (Sophisticated Deep Slate-Teal) */
+/* Standard Operator Buttons (÷, -) (Soft mint-green tiles) */
 #GreenBtn {
-    background-color: qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #3A7D5F, stop:1 #2A5C45);
-    color: #E8F8F0;
-    font-size: 26px;
+    background-color: #D1FAE5;
+    border: 1px solid #A7F3D0;
+    color: #065F46;
+    font-size: 24px;
 }
-#GreenBtn:pressed { background-color: #2A5C45; }
+#GreenBtn:pressed {
+    background-color: #A7F3D0;
+}
 
-/* Special Buttons (+TAX, +OUT) */
-#GoldBtn {
-    background-color: qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #D4A84C, stop:1 #B8892E);
-    color: white;
-    font-size: 14px;
+/* Highlighted Multiplication Button (x) (Soft gradient tile) */
+#GreenHighlightBtn {
+    background-color: qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #10B981, stop:1 #047857);
+    color: #FFFFFF;
+    font-size: 24px;
+    border: 1px solid #047857;
+}
+#GreenHighlightBtn:pressed {
+    background-color: #047857;
+}
+
+/* Highlighted Plus & Equals Buttons (+, =) (Vibrant Premium Green Gradient) */
+#PlusBtn, #EqualBtn {
+    background-color: qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #10B981, stop:1 #047857);
+    color: #FFFFFF;
+    font-size: 26px;
+    border: 1px solid #047857;
+}
+#PlusBtn:pressed, #EqualBtn:pressed {
+    background-color: #047857;
+}
+
+/* Specialty Button (+TAX) (Soft Light Green Tile) */
+#TaxBtn {
+    background-color: #D1FAE5;
+    border: 1px solid #A7F3D0;
+    color: #065F46;
+    font-size: 13px;
     font-weight: 800;
     letter-spacing: 1px;
 }
-#GoldBtn:pressed { background-color: #B8892E; }
+#TaxBtn:pressed {
+    background-color: #A7F3D0;
+}
 
-/* AC Button */
+/* Specialty Button (+OUT) (Luxurious Cream-Orange Satin) */
+#OutBtn {
+    background-color: #FFEFCF;
+    border: 1px solid #FFCC80;
+    color: #D84315;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+#OutBtn:pressed {
+    background-color: #FFCC80;
+}
+
+/* Specialty Button (-RTN) (Luxurious Cream-Red Satin) */
+#RtnBtn {
+    background-color: #FCE4EC;
+    border: 1px solid #F48FB1;
+    color: #AD1457;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+#RtnBtn:pressed {
+    background-color: #F48FB1;
+}
+
+/* AC Button (Elegant Muted Cream-Rose) */
 #AcBtn {
-    background-color: qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #FFF0F0, stop:1 #FFE4E4);
-    color: #CC3333;
+    background-color: #FFF1F2;
+    border: 1px solid #FCA5A5;
+    color: #9F1239;
     font-size: 16px;
     font-weight: 800;
 }
-#AcBtn:pressed { background-color: #FFD0D0; }
+#AcBtn:pressed {
+    background-color: #FCA5A5;
+}
 
-/* Backspace/Delete Button */
+/* Backspace/Delete Button (Soft Mint/Green Tile) */
 #DelBtn {
-    background-color: #E8E4DE;
-    color: rgba(26, 26, 34, 0.6);
+    background-color: #D1FAE5;
+    border: 1px solid #A7F3D0;
+    color: #065F46;
     font-size: 20px;
 }
-#DelBtn:pressed { background-color: #D8D4CE; color: #1A1A22; }
+#DelBtn:pressed {
+    background-color: #A7F3D0;
+}
 
-/* --- QMENU (DROPDOWN) --- */
+
+/* --- DROPDOWN CONTEXT MENU --- */
 QMenu {
     background-color: #FFFFFF;
-    border: 1px solid #E8E4DE;
-    border-radius: 8px;
+    border: 1px solid #C4B49A;
+    border-radius: 12px;
+    padding: 6px;
 }
 QMenu::item {
-    padding: 10px 25px;
+    padding: 10px 24px;
     font-family: "Sora", "Segoe UI", sans-serif;
-    font-size: 15px;
+    font-size: 14px;
     font-weight: 600;
-    color: #1A1A22;
+    color: #334155;
+    border-radius: 8px;
 }
 QMenu::item:selected {
-    background-color: #F8F6F2;
-    color: #B8892E;
+    background-color: #FAF8F2;
+    color: #B58E3F;
 }
 
-/* History Timestamp */
-#TimeTxt {
-    font-size: 11px;
-    color: #B8892E;
-    font-weight: 700;
-    margin-bottom: 5px;
-}
 
-/* --- CUSTOM DIALOG BOXES (About, Tax, History) --- */
-QDialog {
-    background-color: #FAF8F4;
-}
-
+/* --- DIALOG MODALS & FORMS --- */
 #PopupTitle {
-    font-family: "DM Serif Display", "Georgia", serif;
-    font-size: 26px;
-    color: #1A1A22;
+    font-family: "Sora", "Segoe UI", sans-serif;
+    font-size: 22px;
+    font-weight: 800;
+    color: #0F172A;
     margin-bottom: 5px;
 }
 
 #PopupDesc {
     font-family: "Sora", "Segoe UI", sans-serif;
-    font-size: 14px;
-    color: rgba(26,26,34,0.7);
+    font-size: 13px;
+    color: #64748B;
 }
 
-#TaxInput {
+QLabel {
+    color: #334155;
+    font-family: "Sora", "Segoe UI", sans-serif;
+}
+
+/* Date Combo inside Ledger */
+#DateCombo {
     background-color: #FFFFFF;
-    border: 1px solid #E8E4DE;
-    border-radius: 12px;
-    font-size: 30px;
+    border: 1px solid #C4B49A;
+    border-radius: 10px;
+    padding: 6px 16px;
+    font-size: 14px;
     font-weight: 700;
-    color: #1A1A22;
-    padding: 10px;
+    color: #334155;
+}
+
+/* Form Inputs (Tax / Reminders) */
+#TaxInput, #ReminderInput, #ReminderDateTimeEdit {
+    background-color: #FFFFFF;
+    border: 1px solid #C4B49A;
+    border-radius: 12px;
+    font-size: 14px;
+    color: #0F172A;
+    padding: 8px 14px;
+    min-height: 44px;
+    font-family: "Sora", "Segoe UI", sans-serif;
+}
+#TaxInput {
+    font-size: 20px;
+    font-weight: 700;
 }
 
 #PopupBtn {
-    background-color: #3A7D5F;
-    color: white;
+    background-color: qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #10B981, stop:1 #059669);
+    color: #FFFFFF;
     border-radius: 12px;
-    font-size: 16px;
+    font-size: 15px;
+    font-weight: 700;
     padding: 12px;
+    border: none;
 }
-#PopupBtn:pressed { background-color: #2A5C45; }
+#PopupBtn:pressed {
+    background-color: #059669;
+}
 
 #PopupCancelBtn {
-    background-color: #E8E4DE;
-    color: #1A1A22;
+    background-color: #F1F5F9;
+    border: 1px solid #E2E8F0;
+    color: #475569;
     border-radius: 12px;
-    font-size: 16px;
+    font-size: 15px;
+    font-weight: 700;
     padding: 12px;
 }
+#PopupCancelBtn:pressed {
+    background-color: #E2E8F0;
+}
 
-/* Scrollable History Cards */
+
+/* --- STATS STATISTIC CARDS (Daily Total Out) --- */
+#DailyTotalCard {
+    background-color: qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #FFF7ED, stop:1 #FFEDD5);
+    border-radius: 14px;
+    border: 1.5px solid #FDBA74;
+    padding: 8px;
+}
+
+QLabel#DailyTotalLabel {
+    font-family: "Sora", sans-serif;
+    font-size: 10px;
+    font-weight: 800;
+    color: #9A3412;
+    letter-spacing: 1px;
+}
+
+QLabel#DailyTotalVal {
+    font-family: "Sora", "Segoe UI", sans-serif;
+    font-size: 20px;
+    font-weight: 800;
+    color: #C2410C;
+}
+
+#DailyRtnCard {
+    background-color: qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #FFF1F2, stop:1 #FFE4E6);
+    border-radius: 14px;
+    border: 1.5px solid #FDA4AF;
+    padding: 8px;
+}
+
+QLabel#DailyRtnLabel {
+    font-family: "Sora", sans-serif;
+    font-size: 10px;
+    font-weight: 800;
+    color: #9F1239;
+    letter-spacing: 1px;
+}
+
+QLabel#DailyRtnVal {
+    font-family: "Sora", "Segoe UI", sans-serif;
+    font-size: 20px;
+    font-weight: 800;
+    color: #BE123C;
+}
+
+#MoonIcon {
+    font-size: 15px;
+    background-color: #F8F6F0;
+    border-radius: 12px;
+    padding: 4px;
+    min-width: 24px;
+    min-height: 24px;
+}
+
+
+/* --- LEDGER LIST & HISTORY CARDS --- */
 #HistoryItem {
-    background-color: white;
-    border-radius: 16px;
-    border: 1px solid #E8E4DE;
+    background-color: #FFFFFF;
+    border-radius: 18px;
+    border: 1px solid #C4B49A;
     padding: 14px;
     margin-bottom: 10px;
 }
 
 #TimeTxt {
     font-size: 11px;
-    color: #B8892E;
+    color: #B58E3F;
     font-weight: 700;
     margin-bottom: 5px;
 }
 
 #Expr {
     font-size: 13px;
-    color: rgba(26,26,34,0.5);
+    color: #64748B;
     margin-bottom: 4px;
 }
 
 #Res {
-    font-family: "DM Serif Display", serif;
+    font-family: "Sora", sans-serif;
     font-size: 24px;
-    color: #1A1A22;
+    font-weight: 700;
+    color: #0F172A;
 }
 
-/* Date Dropdown inside Ledger */
-#DateCombo {
+#EmptyHistoryLabel {
+    color: #94A3B8;
+    font-size: 15px;
+    margin-top: 30px;
+    font-family: "Sora", sans-serif;
+}
+
+
+/* --- REMINDERS MANAGER LIST CARDS --- */
+#ReminderItem {
     background-color: #FFFFFF;
-    border: 1px solid #E8E4DE;
-    border-radius: 8px;
-    padding: 5px 15px;
-    font-size: 14px;
-    font-weight: bold;
-    color: #1A1A22;
+    border-radius: 18px;
+    border: 1px solid #C4B49A;
+    padding: 14px;
+    margin-bottom: 8px;
 }
 
-/* Scrollbar styling */
-QScrollBar:vertical { width: 6px; background: transparent; }
-QScrollBar::handle:vertical { background: rgba(184,137,46,0.3); border-radius: 3px; }
-QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { height: 0px; }
+#ReminderNoteText {
+    font-family: "Sora", sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    color: #1E293B;
+}
+
+#ReminderDateTimeText {
+    font-family: "Sora", sans-serif;
+    font-size: 12px;
+    color: #64748B;
+}
+
+#StatusBadgePending {
+    background-color: #FEF3C7;
+    color: #D97706;
+    font-size: 10px;
+    font-weight: 800;
+    border-radius: 6px;
+    padding: 4px 8px;
+}
+
+#StatusBadgeFired {
+    background-color: #F1F5F9;
+    color: #64748B;
+    font-size: 10px;
+    font-weight: 700;
+    border-radius: 6px;
+    padding: 4px 8px;
+}
+
+#ReminderDeleteBtn {
+    background-color: transparent;
+    border: none;
+    font-size: 16px;
+}
+#ReminderDeleteBtn:hover {
+    background-color: #FEE2E2;
+    border-radius: 8px;
+}
+
+
+/* --- REMINDER ALARM POPUP --- */
+#AlertHeaderText {
+    font-family: "Sora", sans-serif;
+    font-size: 11px;
+    font-weight: 800;
+    color: #B58E3F;
+    letter-spacing: 1.5px;
+}
+
+#AlertNoteText {
+    font-family: "Sora", sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: #0F172A;
+    margin-bottom: 10px;
+    line-height: 28px;
+}
+
+
+/* --- CUSTOM SCROLLBARS --- */
+QScrollBar:vertical {
+    width: 6px;
+    background: transparent;
+}
+QScrollBar::handle:vertical {
+    background: #E2DCCF;
+    border-radius: 3px;
+}
+QScrollBar::handle:vertical:hover {
+    background: #C8A869;
+}
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0px;
+}
+
+/* --- DYNAMIC RED BELL BADGE --- */
+#BellBadge {
+    color: #EF4444;
+    font-size: 14px;
+    background: transparent;
+}

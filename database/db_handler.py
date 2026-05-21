@@ -31,6 +31,15 @@ def init_db():
         )
     ''')
     cursor.execute('INSERT OR IGNORE INTO settings (key, value) VALUES (?, ?)', ("tax_rate", "15.0"))
+    cursor.execute('''
+        CREATE TABLE IF NOT EXISTS reminders (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            note TEXT,
+            remind_date TEXT,
+            remind_time TEXT,
+            status TEXT DEFAULT 'pending'
+        )
+    ''')
     conn.commit()
     conn.close()
 
@@ -100,3 +109,51 @@ def export_history_to_csv(filepath):
         writer = csv.writer(f)
         writer.writerow(['Date', 'Time', 'Calculation', 'Result'])
         writer.writerows(rows)
+
+
+def add_reminder(note, date_str, time_str):
+    """Saves a new reminder in the database."""
+    conn = sqlite3.connect(DB_PATH)
+    cursor = conn.cursor()
+    cursor.execute('INSERT INTO reminders (note, remind_date, remind_time) VALUES (?, ?, ?)',
+                   (note, date_str, time_str))
+    conn.commit()
+    conn.close()
+
+
+def get_pending_reminders():
+    """Fetches all pending reminders."""
+    conn = sqlite3.connect(DB_PATH)
+    cursor = conn.cursor()
+    cursor.execute('SELECT id, note, remind_date, remind_time FROM reminders WHERE status = \'pending\'')
+    rows = cursor.fetchall()
+    conn.close()
+    return rows
+
+
+def mark_reminder_fired(reminder_id):
+    """Marks a reminder as fired in the database."""
+    conn = sqlite3.connect(DB_PATH)
+    cursor = conn.cursor()
+    cursor.execute('UPDATE reminders SET status = \'fired\' WHERE id = ?', (reminder_id,))
+    conn.commit()
+    conn.close()
+
+
+def delete_reminder(reminder_id):
+    """Deletes a reminder from the database."""
+    conn = sqlite3.connect(DB_PATH)
+    cursor = conn.cursor()
+    cursor.execute('DELETE FROM reminders WHERE id = ?', (reminder_id,))
+    conn.commit()
+    conn.close()
+
+
+def get_all_reminders():
+    """Fetches all reminders ordered by date and time."""
+    conn = sqlite3.connect(DB_PATH)
+    cursor = conn.cursor()
+    cursor.execute('SELECT id, note, remind_date, remind_time, status FROM reminders ORDER BY remind_date DESC, remind_time DESC')
+    rows = cursor.fetchall()
+    conn.close()
+    return rows
